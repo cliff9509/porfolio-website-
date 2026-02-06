@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wycliff Kiprono | MERN Stack Developer</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Elements for Glassmorphism Effect throughout the page -->
+    <div class="fixed-bg">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <nav>
+        <div class="container nav-container">
+            <a href="#hero" class="logo">W<span class="text-gradient">K</span>.</a>
+            <ul class="nav-links">
+                <li><a href="#hero" class="active">Home</a></li>
+                <li><a href="#childhood">Story</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="theme-toggle" aria-label="Toggle Theme">☀️</div>
+            <div class="hamburger">☰</div>
+        </div>
+    </nav>
+
+    <header id="hero" class="hero">
+        <div class="container hero-content fade-in-up">
+            <p class="glow-text" style="color: var(--accent-cyan); font-weight: 600; letter-spacing: 2px;">HELLO, WORLD</p>
+            <h1>Hi, I'm <span class="text-gradient">Wycliff Kiprono</span>.</h1>
+            <p>MERN Stack Developer & Tech Visionary. Building the future of the web with bold ideas and clean code.</p>
+            <div class="button-group">
+                <a href="#skills" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="childhood" class="container">
+        <h2 class="page-title fade-in-up">My <span class="text-gradient">Story</span></h2>
+        
+        <div class="timeline-item fade-in-up delay-1">
+            <div class="glass story-card">
+                <span class="story-date">2005 - Kericho, Kenya</span>
+                <h3>The Beginning</h3>
+                <p>I was born in the lush, green landscapes of Kericho, Kenya. Surrounded by tea fields and nature, I grew up with a curiosity that would eventually extend far beyond my immediate horizon.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item fade-in-up delay-2">
+            <div class="glass story-card">
+                <span class="story-date">Early Interest</span>
+                <h3>A Spark of Curiosity</h3>
+                <p>My fascination with technology began at a young age. While others were playing outside, I found myself drawn to the blinking lights and whirring sounds of computers. I wanted to understand not just how to use them, but how they worked from the inside out.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item fade-in-up delay-3">
+            <div class="glass story-card">
+                <span class="story-date">High School</span>
+                <h3>Hello, World!</h3>
+                <p>High school was where the magic truly happened. I wrote my first line of code, and seeing the screen obey my commands changed everything. It wasn't just text on a screen; it was power. From that moment, I knew I was destined to be a developer.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="container">
+        <h2 class="page-title fade-in-up">Academics & <span class="text-gradient">Growth</span></h2>
+        
+        <div class="timeline">
+            <div class="timeline-item fade-in-up delay-1">
+                <div class="glass story-card">
+                    <span class="story-date">2023 - Present</span>
+                    <h3>BSc. Software Engineering</h3>
+                    <p>Kirinyaga University. Focusing on building scalable, reliable, and efficient software systems. Deepening knowledge in system design and real-world implementation.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item fade-in-up delay-2">
+                <div class="glass story-card">
+                    <span class="story-date">2023</span>
+                    <h3>High School Education</h3>
+                    <p>Successfully completed high school education, marking the beginning of a dedicated journey into the world of technology and software development.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item fade-in-up delay-3">
+                <div class="glass story-card">
+                    <span class="story-date">2022</span>
+                    <h3>Full Stack Bootcamp</h3>
+                    <p>Intensive training in modern web technologies, specializing in the MERN stack. Developed multiple full-stack applications and collaborated in peer review environments.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="container">
+        <h2 class="page-title fade-in-up">Selected <span class="text-gradient">Works</span></h2>
+        <div class="projects-grid">
+            <div class="glass project-card fade-in-up delay-1">
+                <div class="project-content">
+                    <h3>Photographer Website</h3>
+                    <p>A cinematic showcase for professional photography, featuring smooth transitions and high-performance image loading.</p>
+                    <a href="https://shot-by-jakuzi-jhhq.vercel.app/" target="_blank" class="btn btn-outline">Live Demo</a>
+                </div>
+            </div>
+
+            <div class="glass project-card fade-in-up delay-2">
+                <div class="project-content">
+                    <h3>Socket.io Chat App</h3>
+                    <p>Real-time communication platform built with Node.js and Socket.io, supporting instant messaging and group rooms.</p>
+                    <a href="https://github.com/cliff9509/plp-week-5-chat-app.git" target="_blank" class="btn btn-outline">Source Code</a>
+                </div>
+            </div>
+
+            <div class="glass project-card fade-in-up delay-3">
+                <div class="project-content">
+                    <h3>Students Hub</h3>
+                    <p>A comprehensive Q&A platform for campus students to share knowledge and discuss academic topics.</p>
+                    <a href="https://campus-qna-corner.vercel.app/" target="_blank" class="btn btn-outline">Live Demo</a>
+                </div>
+            </div>
+
+            <div class="glass project-card fade-in-up delay-1">
+                <div class="project-content">
+                    <h3>Wellness Pharmacy</h3>
+                    <p>A modern e-commerce solution for pharmaceutical products, prioritizing user experience and clean design.</p>
+                    <a href="https://wellness-sanctuary-design.vercel.app/" target="_blank" class="btn btn-outline">Live Demo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="container">
+        <h2 class="page-title fade-in-up">Tech <span class="text-gradient">Arsenal</span></h2>
+        
+        <div class="skills-grid">
+            <div class="glass skill-card fade-in-up delay-1">
+                <h3 class="glow-text" style="color: #4DB33D; margin-bottom: 10px;">MongoDB</h3>
+                <p>NoSQL Database Design & Aggregation</p>
+                <div class="progress-container">
+                    <div class="progress-bar" data-width="90" style="background: #4DB33D; box-shadow: 0 0 10px #4DB33D;"></div>
+                </div>
+            </div>
+
+            <div class="glass skill-card fade-in-up delay-2">
+                <h3 class="glow-text" style="color: #ffffff; margin-bottom: 10px;">Express.js</h3>
+                <p>RESTful APIs & Middleware</p>
+                <div class="progress-container">
+                    <div class="progress-bar" data-width="85" style="background: #ffffff; box-shadow: 0 0 10px #ffffff;"></div>
+                </div>
+            </div>
+
+            <div class="glass skill-card fade-in-up delay-3">
+                <h3 class="glow-text" style="color: #61DAFB; margin-bottom: 10px;">React</h3>
+                <p>Component Architecture & Hooks</p>
+                <div class="progress-container">
+                    <div class="progress-bar" data-width="95" style="background: #61DAFB; box-shadow: 0 0 10px #61DAFB;"></div>
+                </div>
+            </div>
+
+            <div class="glass skill-card fade-in-up delay-1">
+                <h3 class="glow-text" style="color: #339933; margin-bottom: 10px;">Node.js</h3>
+                <p>Server-side Logic & Performance</p>
+                <div class="progress-container">
+                    <div class="progress-bar" data-width="88" style="background: #339933; box-shadow: 0 0 10px #339933;"></div>
+                </div>
+            </div>
+
+             <div class="glass skill-card fade-in-up delay-2">
+                <h3 class="glow-text" style="color: #f06529; margin-bottom: 10px;">HTML5 & CSS3</h3>
+                <p>Semantic Structure & Modern Layouts</p>
+                <div class="progress-container">
+                    <div class="progress-bar" data-width="98" style="background: linear-gradient(to right, #f06529, #2965f1);"></div>
+                </div>
+            </div>
+
+            <div class="glass skill-card fade-in-up delay-3">
+                <h3 class="glow-text" style="color: #F7DF1E; margin-bottom: 10px;">JavaScript (ES6+)</h3>
+                <p>Asynchronous Programming & DOM</p>
+                <div class="progress-container">
+                    <div class="progress-bar" data-width="92" style="background: #F7DF1E; box-shadow: 0 0 10px #F7DF1E;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="future" class="container">
+        <h2 class="page-title fade-in-up">The <span class="text-gradient">Vision</span></h2>
+
+        <div class="glass" style="padding: 60px; max-width: 900px; margin: 0 auto; text-align: center;">
+           <p class="fade-in-up" style="font-size: 1.5rem; line-height: 1.8; margin-bottom: 40px;">
+               "I envision a future where technology bridges the gap between complex problems and elegant solutions."
+           </p>
+
+           <div class="timeline">
+                <div class="timeline-item fade-in-up delay-1" style="text-align: left;">
+                   <div class="story-card">
+                       <h3>Tech Visionary</h3>
+                       <p>My goal is to not just participate in the tech industry, but to lead it. I aim to architect scalable solutions that impact millions of users globally.</p>
+                   </div>
+                </div>
+
+                <div class="timeline-item fade-in-up delay-2" style="text-align: left;">
+                   <div class="story-card">
+                       <h3>Open Source & Community</h3>
+                       <p>I aspire to give back to the community that taught me so much. Contributing to major open source projects and mentoring the next generation of developers is a key part of my roadmap.</p>
+                   </div>
+                </div>
+
+                <div class="timeline-item fade-in-up delay-3" style="text-align: left;">
+                   <div class="story-card">
+                       <h3>Full Stack Mastery</h3>
+                       <p>Continuing to deepen my expertise in the MERN stack while exploring new frontiers like AI integration and Web3 technologies.</p>
+                   </div>
+                </div>
+           </div>
+        </div>
+   </section>
+
+    <section id="contact" class="container">
+        <h2 class="page-title fade-in-up">Get in <span class="text-gradient">Touch</span></h2>
+        
+        <div class="glass contact-container fade-in-up delay-1">
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" class="form-control" placeholder="Your Name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" class="form-control" placeholder="your@email.com" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" class="form-control" rows="5" placeholder="Let's build something amazing together..." required></textarea>
+                </div>
+                
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer style="text-align: center; padding: 40px 0; color: var(--text-secondary);">
+        <p>&copy; 2026 Wycliff Kiprono. All Rights Reserved.</p>
+    </footer>
+
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
